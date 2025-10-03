@@ -1,0 +1,1 @@
+/** @type {import('next').NextConfig} */\nconst nextConfig = { output: 'standalone' };\nexport default nextConfig;\n

@@ -1,0 +1,1 @@
+FROM node:20-alpine\nWORKDIR /app\nCOPY package.json package-lock.json* yarn.lock* pnpm-lock.yaml* ./\nRUN npm i || true\nCOPY . .\nEXPOSE 3000\nCMD ['npm','run','dev']\n

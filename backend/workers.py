@@ -1,0 +1,1 @@
+from rq import Queue, Connection, Worker\nimport os\nfrom redis import from_url\nif __name__ == '__main__':\n    conn = from_url(os.getenv('REDIS_URL','redis://localhost:6379/0'))\n    with Connection(conn): Worker([Queue('default', connection=conn)]).work(with_scheduler=True)\n

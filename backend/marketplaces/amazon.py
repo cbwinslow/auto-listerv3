@@ -1,0 +1,1 @@
+from pathlib import Path\nimport json\n\ndef publish_to_amazon(client_id: str, product_json_path: Path) -> dict:\n    data=json.loads(Path(product_json_path).read_text())\n    return {'ok': True, 'note':'SP-API feed submission scaffold ready; add credentials and endpoints.'}\n

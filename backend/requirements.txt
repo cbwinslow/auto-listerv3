@@ -1,0 +1,1 @@
+fastapi==0.115.0\nuvicorn[standard]==0.30.5\npydantic-settings==2.4.0\nsqlalchemy==2.0.35\nstripe==10.11.0\npython-multipart==0.0.9\nboto3==1.35.20\nredis==5.0.8\nrq==1.16.2\nrequests==2.32.3\nauthlib==1.3.1\ntenacity==8.5.0\n
